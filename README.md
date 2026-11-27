@@ -4,7 +4,7 @@ Inhaber von [Magerl Digital Solutions](https://magerldigitalsolutions.de).
 Websites, Web-Apps, Schnittstellen, KI-Agenten und Automatisierung.
 Daneben Product Development bei THF Systems.
 
-Zurzeit Weiterbildung zu Data Science & AI. Python, SQL, Statistik,
+Zurzeit Data Science & AI in Vollzeit: Python, SQL, Statistik,
 Machine Learning.
 
 ### Woran ich arbeite
