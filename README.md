@@ -55,5 +55,5 @@ Python, pandas, scipy, seaborn, SQL, Tableau.
 
 ### Erreichbar
 
-[magerldigitalsolutions.de](https://magerldigitalsolutions.de)
-<!-- LinkedIn ergänzen -->
+[magerldigitalsolutions.de](https://magerldigitalsolutions.de) ·
+[LinkedIn](https://linkedin.com/in/florianmagerl)
